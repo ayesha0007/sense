@@ -1,0 +1,52 @@
+{
+    "activeFile": "untitled.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "building.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        },
+        "full-map.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 0.75
+        },
+        "pound.tsx": {
+            "scaleInDock": 0.5,
+            "scaleInEditor": 1
+        },
+        "road_mud.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "untitled.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 380,
+                "y": 505
+            }
+        }
+    },
+    "last.imagePath": "D:/Nisa/game/background remove",
+    "map.height": 32,
+    "map.lastUsedFormat": "tmx",
+    "map.width": 32,
+    "openFiles": [
+        "untitled.tmx",
+        "building.tsx",
+        "road_mud.tsx",
+        "full-map.tsx",
+        "pound.tsx"
+    ],
+    "project": "map.tiled-project",
+    "recentFiles": [
+        "pound.tsx",
+        "full-map.tsx",
+        "road_mud.tsx",
+        "building.tsx",
+        "untitled.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx"
+}

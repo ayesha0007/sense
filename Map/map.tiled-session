@@ -4,8 +4,38 @@
         "."
     ],
     "fileStates": {
+        "D:/Nisa/game/sense/Map/building.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/Nisa/game/sense/Map/collisoion.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/Nisa/game/sense/Map/full-map.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/Nisa/game/sense/Map/pound.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/Nisa/game/sense/Map/road_mud.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/Nisa/game/sense/Map/tree.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/Nisa/game/sense/Map/untitled.tmx": {
+            "scale": 0.44716796875,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 729.0325398558639,
+                "y": 226.98405765450974
+            }
+        },
         "building.tsx": {
             "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        },
+        "collisoion.tsx": {
+            "scaleInDock": 1,
             "scaleInEditor": 1
         },
         "full-map.tsx": {
@@ -20,12 +50,16 @@
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
+        "tree.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        },
         "untitled.tmx": {
-            "scale": 0.5,
-            "selectedLayer": 3,
+            "scale": 0.75,
+            "selectedLayer": 5,
             "viewCenter": {
-                "x": 380,
-                "y": 505
+                "x": 513.3333333333334,
+                "y": 511.3333333333333
             }
         }
     },
@@ -38,10 +72,16 @@
         "building.tsx",
         "road_mud.tsx",
         "full-map.tsx",
-        "pound.tsx"
+        "pound.tsx",
+        "tree.tsx",
+        "collisoion.tsx",
+        "D:/Nisa/game/sense/Map/untitled.tmx"
     ],
     "project": "map.tiled-project",
     "recentFiles": [
+        "D:/Nisa/game/sense/Map/untitled.tmx",
+        "collisoion.tsx",
+        "tree.tsx",
         "pound.tsx",
         "full-map.tsx",
         "road_mud.tsx",
